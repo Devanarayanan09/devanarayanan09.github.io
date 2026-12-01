@@ -185,8 +185,9 @@ namespace PortfolioSite.Migrations
                         {
                             Id = 2,
                             Company = "Cocopalms Tech Pvt Ltd",
-                            Description = "Backend developer on Bizo Suite, a multi-tenant, microservices-based business platform. I build finance, tax and compliance features (GST, XBRL filing, fixed assets, cost centers), reports and dashboards, and the REST APIs and PostgreSQL functions behind them.",
-                            IsCurrent = true,
+                            Description = "Backend developer on Bizo Suite, a multi-tenant, microservices-based business platform. I built finance, tax and compliance features (GST, XBRL filing, fixed assets, cost centers), reports and dashboards, and the REST APIs and PostgreSQL functions behind them.",
+                            EndDate = new DateTime(2026, 12, 3, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            IsCurrent = false,
                             Position = "Senior Backend Developer",
                             StartDate = new DateTime(2025, 12, 2, 0, 0, 0, 0, DateTimeKind.Unspecified),
                             Technologies = ".NET 8, ASP.NET Core Web API, PostgreSQL, Microservices, xUnit"

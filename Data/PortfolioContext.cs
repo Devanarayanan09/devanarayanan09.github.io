@@ -34,9 +34,10 @@ namespace PortfolioSite.Data
                     Id = 2,
                     Company = "Cocopalms Tech Pvt Ltd",
                     Position = "Senior Backend Developer",
-                    Description = "Backend developer on Bizo Suite, a multi-tenant, microservices-based business platform. I build finance, tax and compliance features (GST, XBRL filing, fixed assets, cost centers), reports and dashboards, and the REST APIs and PostgreSQL functions behind them.",
+                    Description = "Backend developer on Bizo Suite, a multi-tenant, microservices-based business platform. I built finance, tax and compliance features (GST, XBRL filing, fixed assets, cost centers), reports and dashboards, and the REST APIs and PostgreSQL functions behind them.",
                     StartDate = new DateTime(2025, 12, 2),
-                    IsCurrent = true,
+                    EndDate = new DateTime(2026, 12, 3),
+                    IsCurrent = false,
                     Technologies = ".NET 8, ASP.NET Core Web API, PostgreSQL, Microservices, xUnit",
                 },
                 new Experience
