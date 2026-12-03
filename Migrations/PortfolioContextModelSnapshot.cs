@@ -127,6 +127,24 @@ namespace PortfolioSite.Migrations
                             FilePath = "/images/Documents/Experience_Letter.pdf",
                             IsPublic = true,
                             Title = "Experience Letter"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Description = "Experience and relieving letter from Cocopalms Tech Pvt Ltd (Dec 2025 to Dec 2026).",
+                            DocumentType = "Experience Letter",
+                            FilePath = "/images/Documents/Cocopalms_Experience_Letter.pdf",
+                            IsPublic = true,
+                            Title = "Experience Letter, Cocopalms"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Description = "Promotion from Senior Backend Developer to Tech Lead at Cocopalms Tech Pvt Ltd, effective Jun 2026.",
+                            DocumentType = "Promotion Letter",
+                            FilePath = "/images/Documents/Cocopalms_Promotion_Letter.pdf",
+                            IsPublic = true,
+                            Title = "Promotion Letter, Cocopalms"
                         });
                 });
 
